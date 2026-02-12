@@ -1,0 +1,17 @@
+[project]
+name = "microgpt"
+version = "0.1.0"
+description = "Learning GPT from scratch: Karpathy's microGPT with experiments"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+microgpt-train = "microgpt:train"
+microgpt-generate = "microgpt:generate"

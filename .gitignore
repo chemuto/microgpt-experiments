@@ -1,4 +1,13 @@
+# Data and model weights (generated, not source code)
 input.txt
+weights.json
+
+# Python
 __pycache__/
 *.pyc
+
+# uv / venv
+.venv/
+
+# OS
 .DS_Store
